@@ -1,0 +1,51 @@
+# data and large files (not in Git)
+docker_context/
+clean_dataset/
+data/
+Dataset*/
+masks_synthetic/
+output/
+output_*/
+runs/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.zip
+*.npz
+
+# generated pictures and temporary folders
+diagnose/
+_stage_compare*/
+masks_backup_*/
+sheet_*.png
+final_check_sheet*.png
+worst_cases*.png
+borderline_pairs*.png
+compare_masks_worst.png
+fix_608x440_check.png
+leak_pairs.png
+pairing_worst.png
+
+# logs
+*.log
+nohup.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.out
+*.toc
+*.synctex.gz
+
+# editor / system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

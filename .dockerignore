@@ -1,0 +1,8 @@
+.git
+docker_context
+clean_dataset
+output*
+runs
+report
+*.zip
+*.pt

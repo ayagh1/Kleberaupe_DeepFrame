@@ -1,0 +1,19 @@
+services:
+  kleberaupe-train:
+    build: .
+    image: kleberaupe-train:latest
+    container_name: kleberaupe-train
+    working_dir: /workspace
+    shm_size: '2gb'
+    volumes:
+      - .:/workspace
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    command: ["bash"]
