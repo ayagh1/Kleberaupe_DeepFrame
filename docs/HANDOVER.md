@@ -23,5 +23,5 @@ Best models: `deeplabv3plus_100ep` (highest IoU on real photos, 0.891) and `deep
 
 ## Open points
 
-- Server GPU used for the training runs: TODO (ask Philipp).
+- Server GPU used for the training runs: TODO.
 - License: not chosen.
